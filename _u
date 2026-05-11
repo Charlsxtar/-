@@ -18,3075 +18,985 @@ include_all_networks: false
 dns:
   upstreams:
     Adguard:
-    - https://dns.adguard-dns.com/dns-query
+      - https://dns.adguard-dns.com/dns-query
     Global DNS:
-    - quic://223.5.5.5:853
-    - quic://223.6.6.6:853
-    - https://223.5.5.5/dns-query
-    - https://223.6.6.6/dns-query
-    - https://dns.google/dns-query
-    - https://dns.alidns.com/dns-query
-    - https://cloudflare-dns.com/dns-query
+      - quic://223.5.5.5:853
+      - quic://223.6.6.6:853
+      - https://223.5.5.5/dns-query
+      - https://223.6.6.6/dns-query
+      - https://dns.google/dns-query
+      - https://dns.alidns.com/dns-query
+      - https://cloudflare-dns.com/dns-query
   forward:
-  - domain_wildcard:
-      match: '*'
-      value: Global DNS
-      disabled: false
+    - domain_wildcard:
+        match: '*'
+        value: Global DNS
+        disabled: false
   hosts:
     video-api.yql.yahoo.com:
-    - 0.0.0.0
+      - 0.0.0.0
     eu-irl-00001.s3.dualstack.eu-west-1.amazonaws.com:
-    - 0.0.0.0
+      - 0.0.0.0
     eu-irl-00001.s3.dualstack.eu-west-1.amazonaws.com:443:
-    - 0.0.0.0
+      - 0.0.0.0
     vk.com/rtrg:
-    - 0.0.0.0
+      - 0.0.0.0
     dai.google.com:
-    - 0.0.0.0
+      - 0.0.0.0
     click.mailchimp.com:
-    - 0.0.0.0
+      - 0.0.0.0
     clientstream.launchdarkly.com:
-    - 0.0.0.0
+      - 0.0.0.0
     api.impact.com:
-    - 0.0.0.0
+      - 0.0.0.0
     impact.com:
-    - 0.0.0.0
+      - 0.0.0.0
     cdn.privacy-mgmt.com:
-    - 0.0.0.0
+      - 0.0.0.0
     consent.trustarc.com:
-    - 0.0.0.0
+      - 0.0.0.0
     mads-eu.amazon.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ngfts.lge.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads.huawei.com:
-    - 0.0.0.0
+      - 0.0.0.0
     xp.apple.com:
-    - 0.0.0.0
+      - 0.0.0.0
     qevents.quora.com:
-    - 0.0.0.0
+      - 0.0.0.0
     pixel.quora.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads.x.com:
-    - 0.0.0.0
+      - 0.0.0.0
     i.instagram.com:
-    - 0.0.0.0
+      - 0.0.0.0
     tr.facebook.com:
-    - 0.0.0.0
+      - 0.0.0.0
     connect.facebook.net:
-    - 0.0.0.0
+      - 0.0.0.0
     browser.sentry-cdn.com:
-    - 0.0.0.0
+      - 0.0.0.0
     bnc.lt:
-    - 0.0.0.0
+      - 0.0.0.0
     tagmanager.google.com:
-    - 0.0.0.0
+      - 0.0.0.0
     pangleglobal.com:
-    - 0.0.0.0
+      - 0.0.0.0
     is.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads.microsoft.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads.reddit.com:
-    - 0.0.0.0
+      - 0.0.0.0
     events.redditmedia.com:
-    - 0.0.0.0
+      - 0.0.0.0
     static.ads-twitter.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads-twitter.com:
-    - 0.0.0.0
+      - 0.0.0.0
     iadsdk.apple.com:
-    - 0.0.0.0
+      - 0.0.0.0
     telemetry.microsoft.com:
-    - 0.0.0.0
+      - 0.0.0.0
     mobile.pipe.aria.microsoft.com:
-    - 0.0.0.0
+      - 0.0.0.0
     an.facebook.com:
-    - 0.0.0.0
+      - 0.0.0.0
     graph.facebook.com:
-    - 0.0.0.0
+      - 0.0.0.0
     ads.facebook.com:
-    - 0.0.0.0
+      - 0.0.0.0
     pagead2.googlesyndication.com:
-    - 0.0.0.0
+      - 0.0.0.0
     googleads.g.doubleclick.net:
-    - 0.0.0.0
+      - 0.0.0.0
 policy_groups:
-- select:
-    name: iBL3ND
-    policies:
-    - Manual-Select
-    - DIRECT
-    - Singapore-Node
-    - Hong-Kong-Node
-    - Japan-Node
-    - Korea-Node
-    - Taiwan-Node
-    - USA-Node
-    - Malaysia-Node
-    - Thailand-Node
-    - India-Node
-    - Vietnam-Node
-    - Dedicated-Line-Node
-    - AiTk-Node
-    - Macau-Node
-    - Philippines-Node
-    - Indonesia-Node
-    - Cambodia-Node
-    - Bhutan-Node
-    - Myanmar-Node
-    - Laos-Node
-    - Australia
-    - Nepal-Node
-    - Pakistan-Node
-    - Bangladesh-Node
-    - SriLanka-Node
-    - Mongolia-Node
-    - Turkmenistan-Node
-    - Kazakhstan-Node
-    - Uzbekistan-Node
-    - Turkey-Node
-    - Tajikistan-Node
-    - Maldives-Node
-    - Iran-Node
-    - Kyrgyzstan-Node
-    - Israel-Node
-    - UAE-Node
-    - SaudiArabia-Node
-    - Qatar-Node
-    - Kuwait-Node
-    - Oman-Node
-    - Bahrain-Node
-    - Jordan-Node
-    - Lebanon-Node
-    - Syria-Node
-    - Iraq-Node
-    - Afghanistan-Node
-    - Yemen-Node
-    - Maldives-Node
-    - Bhutan-Node
-    - Tajikistan-Node
-    - Turkmenistan-Node
-    - Kyrgyzstan-Node
-    - EastTimor-Node
-    - Armenia-Node
-    - Azerbaijan-Node
-    - Georgia-Node
-    - Albania-Node
-    - Andorra-Node
-    - Austria-Node
-    - Belarus-Node
-    - Belgium-Node
-    - BosniaHerzegovina-Node
-    - Bulgaria-Node
-    - Croatia-Node
-    - Cyprus-Node
-    - Czech-Node
-    - Denmark-Node
-    - Estonia-Node
-    - Finland-Node
-    - France-Node
-    - Germany-Node
-    - Greece-Node
-    - Hungary-Node
-    - Iceland-Node
-    - Ireland-Node
-    - Italy-Node
-    - Latvia-Node
-    - Liechtenstein-Node
-    - Lithuania-Node
-    - Luxembourg-Node
-    - Malta-Node
-    - Moldova-Node
-    - Monaco-Node
-    - Montenegro-Node
-    - Netherlands-Node
-    - NorthMacedonia-Node
-    - Norway-Node
-    - Poland-Node
-    - Portugal-Node
-    - Romania-Node
-    - Russia-Node
-    - SanMarino-Node
-    - Serbia-Node
-    - Slovakia-Node
-    - Slovenia-Node
-    - Spain-Node
-    - Sweden-Node
-    - Switzerland-Node
-    - Ukraine-Node
-    - UK-Node
-    - Argentina-Node
-    - Algeria-Node
-    - Angola-Node
-    - AntiguaBarbuda-Node
-    - Barbados-Node
-    - PapuaNewGuinea-Node
-    - Bahamas-Node
-    - Paraguay-Node
-    - Benin-Node
-    - Botswana-Node
-    - Brazil-Node
-    - BurkinaFaso-Node
-    - Burundi-Node
-    - CapeVerde-Node
-    - Cameroon-Node
-    - Canada-Node
-    - CentralAfricanRepublic-Node
-    - Chad-Node
-    - Chile-Node
-    - Comoros-Node
-    - RepublicCongo-Node
-    - DRCongo-Node
-    - CostaRica-Node
-    - IvoryCoast-Node
-    - Cuba-Node
-    - Djibouti-Node
-    - Dominica-Node
-    - DominicanRepublic-Node
-    - Ecuador-Node
-    - Egypt-Node
-    - ElSalvador-Node
-    - EquatorialGuinea-Node
-    - Eritrea-Node
-    - Ethiopia-Node
-    - Fiji-Node
-    - Gabon-Node
-    - Gambia-Node
-    - Ghana-Node
-    - Grenada-Node
-    - Guatemala-Node
-    - Guinea-Node
-    - GuineaBissau-Node
-    - Guyana-Node
-    - Haiti-Node
-    - Honduras-Node
-    - Jamaica-Node
-    - Kenya-Node
-    - Kiribati-Node
-    - Kosovo-Node
-    - Lesotho-Node
-    - Liberia-Node
-    - Libya-Node
-    - Madagascar-Node
-    - Malawi-Node
-    - Mali-Node
-    - Mauritania-Node
-    - Mauritius-Node
-    - Mexico-Node
-    - Micronesia-Node
-    - Mozambique-Node
-    - Namibia-Node
-    - Nauru-Node
-    - NewZealand-Node
-    - Nicaragua-Node
-    - Niger-Node
-    - Nigeria-Node
-    - NorthKorea-Node
-    - Palau-Node
-    - Panama-Node
-    - Peru-Node
-    - Rwanda-Node
-    - SaintKittsNevis-Node
-    - SaintLucia-Node
-    - SaintVincentGrenadines-Node
-    - Samoa-Node
-    - SaoTomePrincipe-Node
-    - Senegal-Node
-    - Seychelles-Node
-    - SierraLeone-Node
-    - Singapore-Node
-    - SolomonIslands-Node
-    - Somalia-Node
-    - SouthAfrica-Node
-    - SouthSudan-Node
-    - Sudan-Node
-    - Suriname-Node
-    - Eswatini-Node
-    - Tanzania-Node
-    - Togo-Node
-    - Tonga-Node
-    - TrinidadTobago-Node
-    - Tunisia-Node
-    - Tuvalu-Node
-    - Uganda-Node
-    - Uruguay-Node
-    - Vanuatu-Node
-    - VaticanCity-Node
-    - Venezuela-Node
-    - Zambia-Node
-    - Zimbabwe-Node
-    flatten: false
-    icon: https://iili.io/K0KrBdQ.png
-    hidden: false
-- select:
-    name: AiTk-Node
-    policies:
-    - India-Node
-    - USA-Node
-    - Korea-Node
-    - Japan-Node
-    - Taiwan-Node
-    - Singapore-Node
-    flatten: true
-    icon: https://iili.io/KSBUGgn.png
-    hidden: false
-- select:
-    name: Manual-Select
-    policies: []
-    flatten: true
-    block_quic: true
-    icon: https://iili.io/K0KvJv1.png
-    hidden: false
-- auto_test:
-    name: Hong-Kong-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: ^(?!.*×).*(?:🇭🇰|Hong Kong|Hong|HK|HKG|HongKong).*$
-    icon: https://iili.io/FaAI3Bt.png
-    hidden: false
-- auto_test:
-    name: Singapore-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇬|Singapore|Singapore|SG
-    icon: https://iili.io/FaRfFXn.png
-    hidden: false
-- auto_test:
-    name: Taiwan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇼|Taiwan|Taiwan|TW|Tai
-    icon: https://iili.io/Kb9Iauj.png
-    hidden: false
-- auto_test:
-    name: Japan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: \b(?!.*×)\b(🇯🇵|Japan|Japan|JP)\b
-    icon: https://iili.io/Fa5AnTb.png
-    hidden: false
-- auto_test:
-    name: Korea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇷|Korea|Korea|KR
-    icon: https://iili.io/Fa5Mdn1.png
-    hidden: false
-- auto_test:
-    name: USA-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇺🇸|USA|United States|USA|US|States
-    icon: https://iili.io/FaAug7s.png
-    hidden: false
-- auto_test:
-    name: Malaysia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇾|Malaysia|Malaysia|Malaysia|MY|Malay
-    icon: https://iili.io/FaA7mPV.png
-    hidden: true
-- auto_test:
-    name: Thailand-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇭|Thailand|THA|TH
-    icon: https://iili.io/FaA5hmb.png
-    hidden: true
-- auto_test:
-    name: India-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇳|India|India|IND|IN
-    icon: https://iili.io/FaARol9.png
-    hidden: true
-- auto_test:
-    name: Vietnam-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇻🇳|Vietnam|VNM|VN
-    icon: https://iili.io/FaTC2yP.png
-    hidden: true
-- auto_test:
-    name: Dedicated-Line-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: IEPL|IPLC|BGP
-    icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/Fast.png
-    hidden: true
-- auto_test:
-    name: Macau-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇴|Macau|MAC|MO
-    hidden: true
-- auto_test:
-    name: Netherlands-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇱|Netherlands|NLD|NL
-    hidden: true
-- auto_test:
-    name: Argentina-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇷|Argentina|ARG|AR
-    hidden: true
-- auto_test:
-    name: Algeria-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇿|Algeria|DZA|DZ
-    hidden: true
-- auto_test:
-    name: Angola-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇴|Angola|AGO|AO
-    hidden: true
-- auto_test:
-    name: AntiguaBarbuda-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇬|AntiguaBarbuda|ATG|AG
-    hidden: true
-- auto_test:
-    name: Barbados-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇧|Barbados|BRB|BB
-    hidden: true
-- auto_test:
-    name: Namibia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇦|Namibia|NAM|NA
-    hidden: true
-- auto_test:
-    name: Nauru-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇷|Nauru|NRU|NR
-    hidden: true
-- auto_test:
-    name: NewZealand-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇿|NewZealand|NZL|NZ
-    hidden: true
-- auto_test:
-    name: Nicaragua-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇮|Nicaragua|NIC|NI
-    hidden: true
-- auto_test:
-    name: Niger-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇪|Niger|NER|NE
-    hidden: true
-- auto_test:
-    name: Palestine-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇸|Palestine|Palestine|PSE|PS
-    hidden: true
-- auto_test:
-    name: Nigeria-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇬|Nigeria|NGA|NG
-    hidden: true
-- auto_test:
-    name: NorthKorea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇵|NorthKorea|PRK|KP
-    hidden: true
-- auto_test:
-    name: Australia
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇺|Australia|Australia|AUS|AU
-    hidden: true
-- auto_test:
-    name: Belize-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇿|Belize|Belize|BZ
-    hidden: true
-- auto_test:
-    name: Palau-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇼|Palau|PLW|PW
-    hidden: true
-- auto_test:
-    name: Panama-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇦|Panama|PAN|PA
-    hidden: true
-- auto_test:
-    name: Peru-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇪|Peru|PER|PE
-    hidden: true
-- auto_test:
-    name: Morocco
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇦|Morocco|MAR|MA
-    hidden: true
-- auto_test:
-    name: Rwanda-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇷🇼|Rwanda|RWA|RW
-    hidden: true
-- auto_test:
-    name: SaintKittsNevis-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇳|SaintKittsNevis|KNA|KN
-    hidden: true
-- auto_test:
-    name: SaintLucia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇨|SaintLucia|LCA|LC
-    hidden: true
-- auto_test:
-    name: SaintVincentGrenadines-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇻🇨|SaintVincentGrenadines|VCT|VC
-    hidden: true
-- auto_test:
-    name: Samoa-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇼🇸|Samoa|WSM|WS
-    hidden: true
-- auto_test:
-    name: SaoTomePrincipe-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇹|SaoTomePrincipe|STP|ST
-    hidden: true
-- auto_test:
-    name: Senegal-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇳|Senegal|SEN|SN
-    hidden: true
-- auto_test:
-    name: Seychelles-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇨|Seychelles|SYC|SC
-    hidden: true
-- auto_test:
-    name: SierraLeone-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇱|SierraLeone|SLE|SL
-    hidden: true
-- auto_test:
-    name: PapuaNewGuinea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇬|PapuaNewGuinea|PNG|PG
-    hidden: true
-- auto_test:
-    name: Bahamas-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇸|Bahamas|BHS|BS
-    hidden: true
-- auto_test:
-    name: Paraguay-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇾|Paraguay|PRY|PY
-    hidden: true
-- auto_test:
-    name: Benin-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇯|Benin|BEN|BJ
-    hidden: true
-- auto_test:
-    name: Botswana-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇼|Botswana|BWA|BW
-    hidden: true
-- auto_test:
-    name: Brazil-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇷|Brazil|BRA|BR
-    hidden: true
-- auto_test:
-    name: Lesotho-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇸|Lesotho|LSO|LS
-    hidden: true
-- auto_test:
-    name: Liberia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇷|Liberia|LBR|LR
-    hidden: true
-- auto_test:
-    name: Libya-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇾|Libya|LBY|LY
-    hidden: true
-- auto_test:
-    name: Madagascar-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇬|Madagascar|MDG|MG
-    hidden: true
-- auto_test:
-    name: Malawi-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇼|Malawi|MWI|MW
-    hidden: true
-- auto_test:
-    name: Mali-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇱|Mali|MLI|ML
-    hidden: true
-- auto_test:
-    name: Mauritania-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇷|Mauritania|MRT|MR
-    hidden: true
-- auto_test:
-    name: Mauritius-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇺|Mauritius|MUS|MU
-    hidden: true
-- auto_test:
-    name: Mexico-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇽|Mexico|MEX|MX
-    hidden: true
-- auto_test:
-    name: Micronesia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇫🇲|Micronesia|FSM|FM
-    hidden: true
-- auto_test:
-    name: Mozambique-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇿|Mozambique|MOZ|MZ
-    hidden: true
-- auto_test:
-    name: BurkinaFaso-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇫|BurkinaFaso|BFA|BF
-    hidden: true
-- auto_test:
-    name: Burundi-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇮|Burundi|BDI|BI
-    hidden: true
-- auto_test:
-    name: CapeVerde-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇻|CapeVerde|CPV|CV
-    hidden: true
-- auto_test:
-    name: Cameroon-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇲|Cameroon|CMR|CM
-    hidden: true
-- auto_test:
-    name: Canada-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇦|Canada|CAN|CA
-    hidden: true
-- auto_test:
-    name: CentralAfricanRepublic-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇫|CentralAfricanRepublic|CAF|CF
-    hidden: true
-- auto_test:
-    name: Chad-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇩|Chad|TCD|TD
-    hidden: true
-- auto_test:
-    name: Chile-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇱|Chile|CHL|CL
-    hidden: true
-- auto_test:
-    name: Comoros-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇲|Comoros|COM|KM
-    hidden: true
-- auto_test:
-    name: RepublicCongo-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇬|RepublicCongo|COG|CG
-    hidden: true
-- auto_test:
-    name: DRCongo-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇩|DRCongo|COD|CD
-    hidden: true
-- auto_test:
-    name: NorthMacedonia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇰|NorthMacedonia|MKD|MK
-    hidden: true
-- auto_test:
-    name: CostaRica-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇷|CostaRica|CRI|CR
-    hidden: true
-- auto_test:
-    name: IvoryCoast-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇮|IvoryCoast|CIV|CI
-    hidden: true
-- auto_test:
-    name: Cuba-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇺|Cuba|CUB|CU
-    hidden: true
-- auto_test:
-    name: Djibouti-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇯|Djibouti|DJI|DJ
-    hidden: true
-- auto_test:
-    name: Dominica-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇲|Dominica|DMA|DM
-    hidden: true
-- auto_test:
-    name: DominicanRepublic-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇴|DominicanRepublic|DOM|DO
-    hidden: true
-- auto_test:
-    name: Ecuador-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇨|Ecuador|ECU|EC
-    hidden: true
-- auto_test:
-    name: Egypt-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇬|Egypt|EGY|EG
-    hidden: true
-- auto_test:
-    name: ElSalvador-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇻|ElSalvador|SLV|SV
-    hidden: true
-- auto_test:
-    name: EquatorialGuinea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇶|EquatorialGuinea|GNQ|GQ
-    hidden: true
-- auto_test:
-    name: Eritrea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇷|Eritrea|ERI|ER
-    hidden: true
-- auto_test:
-    name: Ethiopia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇹|Ethiopia|ETH|ET
-    hidden: true
-- auto_test:
-    name: Fiji-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇫🇯|Fiji|FJI|FJ
-    hidden: true
-- auto_test:
-    name: Gabon-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇦|Gabon|GAB|GA
-    hidden: true
-- auto_test:
-    name: Gambia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇲|Gambia|GMB|GM
-    hidden: true
-- auto_test:
-    name: Ghana-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇭|Ghana|GHA|GH
-    hidden: true
-- auto_test:
-    name: Grenada-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇩|Grenada|GRD|GD
-    hidden: true
-- auto_test:
-    name: Guatemala-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇹|Guatemala|GTM|GT
-    hidden: true
-- auto_test:
-    name: Guinea-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇳|Guinea|GIN|GN
-    hidden: true
-- auto_test:
-    name: GuineaBissau-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇼|GuineaBissau|GNB|GW
-    hidden: true
-- auto_test:
-    name: Guyana-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇾|Guyana|GUY|GY
-    hidden: true
-- auto_test:
-    name: Haiti-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇭🇹|Haiti|HTI|HT
-    hidden: true
-- auto_test:
-    name: Honduras-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇭🇳|Honduras|HND|HN
-    hidden: true
-- auto_test:
-    name: Jamaica-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇯🇲|Jamaica|JAM|JM
-    hidden: true
-- auto_test:
-    name: Kenya-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇪|Kenya|KEN|KE
-    hidden: true
-- auto_test:
-    name: Kiribati-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇮|Kiribati|KIR|KI
-    hidden: true
-- auto_test:
-    name: Kosovo-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇽🇰|Kosovo|XKX|XK
-    hidden: true
-- auto_test:
-    name: Norway-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇴|Norway|NOR|NO
-    hidden: true
-- auto_test:
-    name: Poland-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇱|Poland|POL|PL
-    hidden: true
-- auto_test:
-    name: Portugal-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇹|Portugal|PRT|PT
-    hidden: true
-- auto_test:
-    name: Romania-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇷🇴|Romania|ROU|RO
-    hidden: true
-- auto_test:
-    name: Russia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇷🇺|Russia|RUS|RU
-    hidden: true
-- auto_test:
-    name: SanMarino-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇲|SanMarino|SMR|SM
-    hidden: true
-- auto_test:
-    name: Serbia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇷🇸|Serbia|SRB|RS
-    hidden: true
-- auto_test:
-    name: Slovakia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇰|Slovakia|SVK|SK
-    hidden: true
-- auto_test:
-    name: Slovenia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇮|Slovenia|SVN|SI
-    hidden: true
-- auto_test:
-    name: Spain-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇸|Spain|ESP|ES
-    hidden: true
-- auto_test:
-    name: Sweden-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇪|Sweden|SWE|SE
-    hidden: true
-- auto_test:
-    name: Switzerland-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇭|Switzerland|CHE|CH
-    hidden: true
-- auto_test:
-    name: Ukraine-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇺🇦|Ukraine|UKR|UA
-    hidden: true
-- auto_test:
-    name: UK-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: ^(?!.*Remaining-Traffic).*?(?:🇬🇧|UK|GBR|GB|EN)
-    hidden: true
-- auto_test:
-    name: Albania-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇱|Albania|ALB|AL
-    hidden: true
-- auto_test:
-    name: Andorra-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇩|Andorra|AND|AD
-    hidden: true
-- auto_test:
-    name: Austria-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇹|Austria|AUT|AT
-    hidden: true
-- auto_test:
-    name: SolomonIslands-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇧|SolomonIslands|SLB|SB
-    hidden: true
-- auto_test:
-    name: Somalia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇴|Somalia|SOM|SO
-    hidden: true
-- auto_test:
-    name: SouthAfrica-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇿🇦|SouthAfrica|ZAF|ZA
-    hidden: true
-- auto_test:
-    name: SouthSudan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇸|SouthSudan|SSD|SS
-    hidden: true
-- auto_test:
-    name: Sudan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇩|Sudan|SDN|SD
-    hidden: true
-- auto_test:
-    name: Suriname-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇷|Suriname|SUR|SR
-    hidden: true
-- auto_test:
-    name: Eswatini-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇿|Eswatini|SWZ|SZ
-    hidden: true
-- auto_test:
-    name: Tanzania-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇿|Tanzania|TZA|TZ
-    hidden: true
-- auto_test:
-    name: Togo-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇬|Togo|TGO|TG
-    hidden: true
-- auto_test:
-    name: Tonga-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇴|Tonga|TON|TO
-    hidden: true
-- auto_test:
-    name: TrinidadTobago-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇹|TrinidadTobago|TTO|TT
-    hidden: true
-- auto_test:
-    name: Tunisia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇳|Tunisia|TUN|TN
-    hidden: true
-- auto_test:
-    name: Tuvalu-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇻|Tuvalu|TUV|TV
-    hidden: true
-- auto_test:
-    name: Uganda-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇺🇬|Uganda|UGA|UG
-    hidden: true
-- auto_test:
-    name: Uruguay-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇺🇾|Uruguay|URY|UY
-    hidden: true
-- auto_test:
-    name: Vanuatu-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇻🇺|Vanuatu|VUT|VU
-    hidden: true
-- auto_test:
-    name: VaticanCity-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇻🇦|Vatican|VAT|VA
-    hidden: true
-- auto_test:
-    name: Venezuela-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇻🇪|Venezuela|VEN|VE
-    hidden: true
-- auto_test:
-    name: Zambia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇿🇲|Zambia|ZMB|ZM
-    hidden: true
-- auto_test:
-    name: Zimbabwe-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇿🇼|Zimbabwe|ZWE|ZW
-    hidden: true
-- auto_test:
-    name: Belarus-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇾|Belarus|BLR|BY
-    hidden: true
-- auto_test:
-    name: Belgium-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇪|Belgium|BEL|BE
-    hidden: true
-- auto_test:
-    name: BosniaHerzegovina-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇦|BosniaHerzegovina|Bosnia|Bosnia|BosniaHerzegovina|BIH|BA
-    hidden: true
-- auto_test:
-    name: Bulgaria-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇬|Bulgaria|BGR|BG
-    hidden: true
-- auto_test:
-    name: Croatia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇭🇷|Croatia|HRV|HR
-    hidden: true
-- auto_test:
-    name: Cyprus-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇾|Cyprus|CYP|CY
-    icon: https://iili.io/Kq9uM5Q.png
-    hidden: true
-- auto_test:
-    name: Czech-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇨🇿|Czech|CZE|CZ
-    hidden: true
-- auto_test:
-    name: Denmark-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇰|Denmark|DNK|DK
-    hidden: true
-- auto_test:
-    name: Estonia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇪🇪|Estonia|EST|EE
-    hidden: true
-- auto_test:
-    name: Finland-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇫🇮|Finland|FIN|FI
-    hidden: true
-- auto_test:
-    name: France-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇫🇷|France|FRA|FR
-    hidden: true
-- auto_test:
-    name: Germany-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇩🇪|Germany|DEU|DE
-    hidden: true
-- auto_test:
-    name: Greece-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇷|Greece|GRC|GR
-    hidden: true
-- auto_test:
-    name: Hungary-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇭🇺|Hungary|HUN|HU
-    hidden: true
-- auto_test:
-    name: Iceland-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇸|Iceland|ISL|IS
-    hidden: true
-- auto_test:
-    name: Ireland-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇪|Ireland|IRL|IE
-    hidden: true
-- auto_test:
-    name: Italy-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇹|Italy|ITA|IT
-    hidden: true
-- auto_test:
-    name: Latvia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇻|Latvia|LVA|LV
-    hidden: true
-- auto_test:
-    name: Liechtenstein-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇮|Liechtenstein|LIE|LI
-    hidden: true
-- auto_test:
-    name: Lithuania-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇹|Lithuania|LTU|LT
-    hidden: true
-- auto_test:
-    name: Luxembourg-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇺|Luxembourg|LUX|LU
-    hidden: true
-- auto_test:
-    name: Malta-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇹|Malta|MLT|MT
-    hidden: true
-- auto_test:
-    name: Moldova-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇩|Moldova|MDA|MD
-    hidden: true
-- auto_test:
-    name: Monaco-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇨|Monaco|MCO|MC
-    hidden: true
-- auto_test:
-    name: Montenegro-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇪|Montenegro|MNE|ME
-    hidden: true
-- auto_test:
-    name: EastTimor-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇱|EastTimor|TLS|TL
-    hidden: true
-- auto_test:
-    name: Armenia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇲|Armenia|ARM|AM
-    icon: https://iili.io/KfpSO1n.png
-    hidden: true
-- auto_test:
-    name: Azerbaijan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇿|Azerbaijan|AZE|AZ
-    icon: https://iili.io/KfpQF3B.png
-    hidden: true
-- auto_test:
-    name: Georgia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇬🇪|Georgia|GEO|GE
-    icon: https://iili.io/Kq9G1rN.png
-    hidden: true
-- auto_test:
-    name: Maldives-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇻|Maldives|MDV|MV
-    icon: https://iili.io/KqdJbEB.png
-    hidden: true
-- auto_test:
-    name: Bhutan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇹|Bhutan|BTN|BT
-    icon: https://iili.io/Kfy6Ehv.png
-    hidden: true
-- auto_test:
-    name: Tajikistan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇯|Tajikistan|TJK|TJ
-    hidden: true
-- auto_test:
-    name: Turkmenistan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇲|Turkmenistan|TKM|TM
-    hidden: true
-- auto_test:
-    name: Kyrgyzstan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇬|Kyrgyzstan|KGZ|KG
-    icon: https://iili.io/KqJg1V4.png
-    hidden: true
-- auto_test:
-    name: Philippines-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇭|Philippines|PHL|PH
-    hidden: true
-- auto_test:
-    name: Indonesia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇩|Indianesia|IDN|ID
-    icon: https://iili.io/Kq9rghx.png
-    hidden: true
-- auto_test:
-    name: Cambodia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇭|Cambodia|KHM|KH
-    icon: https://iili.io/Kq9dVOx.png
-    hidden: true
-- auto_test:
-    name: Myanmar-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇲|Myanmar|MMR|MM
-    hidden: true
-- auto_test:
-    name: Laos-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇦|Laos|LAO|LA
-    icon: https://iili.io/KqJLDj1.png
-    hidden: true
-- auto_test:
-    name: Nepal-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇳🇵|Nepal|NPL|NP
-    hidden: true
-- auto_test:
-    name: Pakistan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇵🇰|Pakistan|PAK|PK
-    hidden: true
-- auto_test:
-    name: Bangladesh-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇩|Bangladesh|BGD|BD
-    icon: https://iili.io/KfyvTla.png
-    hidden: true
-- auto_test:
-    name: SriLanka-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇰|SriLanka|LKA|LK
-    hidden: true
-- auto_test:
-    name: Mongolia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇲🇳|Mongolia|MNG|MN
-    icon: https://iili.io/Kqdo9Ps.png
-    hidden: true
-- auto_test:
-    name: Kazakhstan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇿|Kazakhstan|KAZ|KZ
-    icon: https://iili.io/KqJXxne.png
-    hidden: true
-- auto_test:
-    name: Uzbekistan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇺🇿|Uzbekistan|UZB|UZ
-    hidden: true
-- auto_test:
-    name: Turkey-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇹🇷|Turkey|TUR|TR
-    hidden: true
-- auto_test:
-    name: Iran-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇷|Iran|IRN|IR
-    icon: https://iili.io/KqJqTOX.png
-    hidden: true
-- auto_test:
-    name: Israel-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇱|Israel|ISR|IL
-    icon: https://iili.io/KqJ57LB.png
-    hidden: true
-- auto_test:
-    name: UAE-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇪|UAE|ARE|AE
-    hidden: true
-- auto_test:
-    name: SaudiArabia-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇦|SaudiArabia|SAU|SA
-    hidden: true
-- auto_test:
-    name: Qatar-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇶🇦|Qatar|QAT|QA
-    hidden: true
-- auto_test:
-    name: Kuwait-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇰🇼|Kuwait|KWT|KW
-    icon: https://iili.io/KqJeUle.png
-    hidden: true
-- auto_test:
-    name: Oman-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇴🇲|Oman|OMN|OM
-    hidden: true
-- auto_test:
-    name: Bahrain-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇧🇭|Bahrain|BHR|BH
-    icon: https://iili.io/KfyMikF.png
-    hidden: true
-- auto_test:
-    name: Jordan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇯🇴|Jordan|JOR|JO
-    icon: https://iili.io/KqJ0pja.png
-    hidden: true
-- auto_test:
-    name: Lebanon-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇱🇧|Lebanon|LBN|LB
-    icon: https://iili.io/KqJbEs1.png
-    hidden: true
-- auto_test:
-    name: Syria-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇸🇾|Syria|SYR|SY
-    hidden: true
-- auto_test:
-    name: Iraq-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇮🇶|Iraq|IRQ|IQ
-    icon: https://iili.io/KqJxHw7.png
-    hidden: true
-- auto_test:
-    name: Afghanistan-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇦🇫|Afghanistan|AFG|AF
-    icon: https://iili.io/Kfpheg2.png
-    hidden: true
-- auto_test:
-    name: Yemen-Node
-    policies:
-    - Manual-Select
-    flatten: true
-    filter: 🇾🇪|Yemen|YEM|YE
-    hidden: true
-- auto_test:
-    name: Gemini
-    policies:
-    - AiTk-Node
-    flatten: false
-    hidden: true
-- select:
-    name: Reddit
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- load_balance:
-    name: Himalaya
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Sohu
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: JobFinder
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Eleme
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Suning
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: AiQiCha
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Migu
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: LeTV
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: DiDi
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: SMZDM
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: YYeTs
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Douban
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: ifengNews
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: VipShop
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: DingTalk
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: NetEaseMusic
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Soul
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Line
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: OK
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: QQMusic
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: BaiduTieba
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Kuaishou
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- load_balance:
-    name: LanzouCloud
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Youku
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Weibo
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Xiaohongshu
-    policies: []
-    flatten: false
-    hidden: true
-- select:
-    name: HongguoDrama
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: missav
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: xvideos
-    policies:
-    - iBL3ND
-    hidden: true
-- select:
-    name: Pornhub
-    policies:
-    - iBL3ND
-    hidden: true
-- select:
-    name: BeautyCamera
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: MeiTu
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: SougouInput
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: Weifeng
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: JingDong
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: Discord
-    policies:
-    - iBL3ND
-    hidden: true
-- select:
-    name: Pinduoduo
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: CoolApk
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: NetEase
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: Siri
-    policies:
-    - DIRECT
-    - iBL3ND
-    icon: ''
-    hidden: true
-- load_balance:
-    name: Baidu
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Netflix
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Voice
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- load_balance:
-    name: iC
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Tongcheng
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Ctrip
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: CCB
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: CGB
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: BOCOM
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: CEB
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: PSBC
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: ABC
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: CMB
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: BOC
-    policies:
-    - DIRECT
-    hidden: true
-- select:
-    name: ChinaUnicom
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: ChinaTelecom
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: GaoDeMap
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: iQIYI
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- load_balance:
-    name: Store
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: QQ
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: GitHub
-    policies:
-    - iBL3ND
-    icon: ''
-    hidden: true
-- select:
-    name: Alipay
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: Meituan
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: Huya
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: '115'
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: TencentVideo
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: Binance
-    policies:
-    - AiTk-Node
-    flatten: false
-    hidden: true
-- select:
-    name: Douyin
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- select:
-    name: YouTube
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: TG
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Ai
-    policies:
-    - AiTk-Node
-    flatten: false
-    filter: 🇯🇵|Japan|Japan|JP|🇰🇷|Korea|Korea|KR|🇺🇸|USA|USA|US|🇸🇬|Singapore|Singapore|SG
-    icon: https://iili.io/KjKWB5v.png
-    hidden: true
-- select:
-    name: TK
-    policies:
-    - AiTk-Node
-    flatten: false
-    filter: 🇯🇵|Japan|Japan|JP|🇰🇷|Korea|Korea|KR|🇺🇸|USA|USA|US|🇸🇬|Singapore|Singapore|SG
-    icon: https://iili.io/KSBrVt4.png
-    hidden: true
-- select:
-    name: IG
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: PayPal
-    policies:
-    - iBL3ND
-    icon: ''
-    hidden: true
-- load_balance:
-    name: Emby
-    policies:
-    - DIRECT
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Spotify
-    policies:
-    - iBL3ND
-    icon: ''
-    hidden: true
-- select:
-    name: X
-    policies:
-    - iBL3ND
-    icon: ''
-    hidden: true
-- select:
-    name: TF
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: WeChat
-    policies:
-    - DIRECT
-    icon: ''
-    hidden: true
-- load_balance:
-    name: Bilibili
-    policies:
-    - Macau-Node
-    - Taiwan-Node
-    - Hong-Kong-Node
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: SpeedTest
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Apple
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-- select:
-    name: Google
-    policies:
-    - iBL3ND
-    flatten: false
-    hidden: true
-- select:
-    name: Microsoft
-    policies:
-    - DIRECT
-    flatten: false
-    hidden: true
-rules:
-- rule_set:
-    name: amazon ads
-    match: eu-irl-00001.s3.dualstack.eu-west-1.amazonaws.com
-    policy: REJECT
-    disabled: false
-- rule_set:
-    match: video-api.yql.yahoo.com
-    policy: REJECT
-    disabled: false
-- domain:
-    match: vk.com/rtrg
-    policy: REJECT
-    disabled: false
-- rule_set:
-    name: Anti Ad
-    match: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt
-    policy: REJECT
-    disabled: false
-- rule_set:
-    name: Broad Ads
-    match: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
-    policy: REJECT
-    disabled: false
-- domain_keyword:
-    match: advertising
-    policy: REJECT
-    disabled: false
-- domain_keyword:
-    match: pagead
-    policy: REJECT
-    disabled: false
-- domain_keyword:
-    match: adservice
-    policy: REJECT
-    disabled: false
-- domain_keyword:
-    match: googlesyndication
-    policy: REJECT
-    disabled: false
-- domain_keyword:
-    match: doubleclick
-    policy: REJECT
-    disabled: false
-- domain_suffix:
-    match: connect.facebook.net
-    policy: REJECT
-    disabled: false
-- domain_suffix:
-    match: graph.facebook.com
-    policy: REJECT
-    disabled: false
-- rule_set:
-    name: AWAvenue-Ads
-    match: https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/Ads_AWAvenue.yaml
-    policy: REJECT-DROP
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Uber-Eins/NetConfig/refs/heads/main/Rules/Advertising.list
-    policy: REJECT-DROP
-    disabled: false
-- rule_set:
-    match: https://adrules.top/adrules.list
-    policy: REJECT-DROP
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BlockHttpDNS/BlockHttpDNS.list
-    policy: REJECT-DROP
-    disabled: false
-- rule_set:
-    match: https://ruleset.skk.moe/List/non_ip/sogouinput.conf
-    policy: REJECT-DROP
-    disabled: false
-- domain_suffix:
-    match: egernlicense.com
-    policy: REJECT-DROP
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/missav.list
-    policy: missav
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/xvideos.list
-    policy: xvideos
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/pornhub.list
-    policy: Pornhub
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TelegramSG/TelegramSG.list
-    policy: TG
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/Telegram.list
-    policy: TG
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Repcz/EgernRules/X/Rules/YouTube/YouTube.yaml
-    policy: YouTube
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/YouTube.list
-    policy: YouTube
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/Instagram.list
-    policy: IG
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list
-    policy: Netflix
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list
-    policy: GitHub
-    disabled: true
-- rule_set:
-    name: Adobe Activation
-    match: https://raw.githubusercontent.com/Centralmatrix3/Ruleset/master/Egern/AdobeActivation/AdobeActivation.yaml
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/Line.list
-    policy: Line
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PayPal/PayPal.list
-    policy: PayPal
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list
-    policy: Spotify
-- rule_set:
-    match: https://whatshub.top/rule/Discord.list
-    policy: Discord
-- rule_set:
-    match: https://whatshub.top/rule/Reddit.list
-    policy: Reddit
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Speedtest/Speedtest.list
-    policy: SpeedTest
-- rule_set:
-    name: TK
-    match: https://whatshub.top/rule/TikTok.list
-    policy: TK
-    disabled: false
-- rule_set:
-    name: Binance
-    match: https://whatshub.top/rule/Binance.list
-    policy: Binance
-    disabled: false
-- rule_set:
-    name: OKX
-    match: https://whatshub.top/rule/OKX.list
-    policy: OK
-    disabled: false
-- rule_set:
-    match: https://www.naiixi.com/Extra_Crypto.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: ChatGPT
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: ChatGPT
-    match: https://whatshub.top/rule/OpenAI.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: Gemini
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/Gemini.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: Gemini
-    match: https://whatshub.top/rule/Gemini.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Crypto/Crypto.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: AI-Rules-Collection
-    match: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: Lige-AI-Rules
-    match: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/rule/openai.list
-    policy: Ai
-    disabled: false
-- rule_set:
-    name: X
-    match: https://whatshub.top/rule/Twitter.list
-    policy: X
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleDrive/GoogleDrive.list
-    policy: Voice
-    disabled: false
-- rule_set:
-    name: GoogleFCM
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleFCM/GoogleFCM.list
-    policy: Google
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list
-    policy: Google
-    disabled: false
-- rule_set:
-    match: https://github.com/Repcz/Tool/raw/X/Surge/Rules/Emby.list
-    policy: Emby
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Siri/Siri.list
-    policy: Siri
-- rule_set:
-    match: https://whatshub.top/rule/115.list
-    policy: '115'
-- rule_set:
-    name: Suning
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/SuNing/SuNing.list
-    policy: Suning
-    disabled: false
-- rule_set:
-    name: LeTV
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/LeTV/LeTV.list
-    policy: LeTV
-    disabled: false
-- rule_set:
-    name: Douban
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/DouBan/DouBan.list
-    policy: Douban
-    disabled: false
-- rule_set:
-    name: Sohu
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Sohu/Sohu.list
-    policy: Sohu
-    disabled: false
-- rule_set:
-    name: Migu
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Migu/Migu.list
-    policy: Migu
-    disabled: false
-- rule_set:
-    name: Xiaohongshu
-    match: https://whatshub.top/rule/XiaoHongShu.list
-    policy: Xiaohongshu
-    disabled: false
-- rule_set:
-    name: WeChat
-    match: https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/WeChat.yaml
-    policy: WeChat
-    disabled: false
-- rule_set:
-    name: WeChat
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeChat/WeChat.list
-    policy: WeChat
-    disabled: false
-- rule_set:
-    name: DingTalk
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/DingTalk/DingTalk.list
-    policy: DingTalk
-    disabled: false
-- rule_set:
-    name: Ctrip
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/XieCheng/XieCheng.list
-    policy: Ctrip
-    disabled: false
-- rule_set:
-    name: Tongcheng
-    match: https://whatshub.top/rule/TongCheng.list
-    policy: Tongcheng
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/Soul.list
-    policy: Soul
-    disabled: false
-- rule_set:
-    name: Kuaishou
-    match: https://whatshub.top/rule/KuaiShou.list
-    policy: Kuaishou
-    disabled: false
-- rule_set:
-    name: Huya
-    match: https://whatshub.top/rule/HuYa.list
-    policy: Huya
-    disabled: false
-- rule_set:
-    name: Youku
-    match: https://whatshub.top/rule/Youku.list
-    policy: Youku
-    disabled: false
-- rule_set:
-    name: Weibo
-    match: https://whatshub.top/rule/Weibo.list
-    policy: Weibo
-    disabled: false
-- rule_set:
-    name: Meituan
-    match: https://whatshub.top/rule/MeiTuan.list
-    policy: Meituan
-    disabled: false
-- rule_set:
-    name: JingDong
-    match: https://whatshub.top/rule/JingDong.list
-    policy: JingDong
-    disabled: false
-- rule_set:
-    name: Weifeng
-    match: Weifeng
-    policy: Weifeng
-    disabled: false
-- rule_set:
-    name: CoolApk
-    match: CoolApk
-    policy: CoolApk
-    disabled: false
-- rule_set:
-    name: Baidu
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Baidu/Baidu.list
-    policy: Baidu
-    disabled: false
-- rule_set:
-    name: NetEase
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/NetEase/NetEase.list
-    policy: NetEase
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TestFlight/TestFlight.list
-    policy: TF
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/iCloud/iCloud.list
-    policy: iC
-- rule_set:
-    name: AppleIntelligence
-    match: https://raw.githubusercontent.com/xxxjacc/LoonRules/main/AppleIntelligence.list
-    policy: Apple
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppStore/AppStore.list
-    policy: Store
-- rule_set:
-    match: https://raw.githubusercontent.com/yuumimi/rules/release/loon/apple@cn.txt
-    policy: Apple
-    disabled: false
-- rule_set:
-    name: Apple
-    match: https://github.com/Blankwonder/surge-list/raw/master/apple.list
-    policy: Apple
-    disabled: false
-- rule_set:
-    name: AiQiCha
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AiQiCha/AiQiCha.list
-    policy: AiQiCha
-    disabled: false
-- rule_set:
-    name: Pinduoduo
-    match: https://whatshub.top/rule/Pinduoduo.list
-    policy: Pinduoduo
-    disabled: false
-- rule_set:
-    name: VipShop
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/VipShop/VipShop.list
-    policy: VipShop
-    disabled: false
-- rule_set:
-    name: Alipay
-    match: https://whatshub.top/rule/AliPay.list
-    policy: Alipay
-    disabled: false
-- rule_set:
-    name: Eleme
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Eleme/Eleme.list
-    policy: Eleme
-    disabled: false
-- rule_set:
-    name: ifengNews
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/FengHuangWang/FengHuangWang.list
-    policy: ifengNews
-    disabled: false
-- rule_set:
-    name: LanzouCloud
-    match: https://whatshub.top/rule/LanZouYun.list
-    policy: LanzouCloud
-    disabled: false
-- rule_set:
-    name: iQIYI
-    match: https://whatshub.top/rule/iQIYI.list
-    policy: iQIYI
-    disabled: false
-- rule_set:
-    name: QQMusic
-    match: https://whatshub.top/rule/QQMusic.list
-    policy: QQMusic
-    disabled: false
-- rule_set:
-    name: DiDi
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/DiDi/DiDi.list
-    policy: DiDi
-    disabled: false
-- rule_set:
-    name: BaiduTieba
-    match: https://whatshub.top/rule/BaiDuTieBa.list
-    policy: BaiduTieba
-    disabled: false
-- rule_set:
-    name: MeiTuXiuXiu
-    match: https://whatshub.top/rule/MeiTu.list
-    policy: MeiTu
-    disabled: false
-- rule_set:
-    name: HongguoDrama
-    match: HongguoDrama
-    policy: HongguoDrama
-    disabled: false
-- rule_set:
-    name: Douyin
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/DouYin/DouYin.list
-    policy: Douyin
-    disabled: false
-- rule_set:
-    name: JobFinder51
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/51Job/51Job.list
-    policy: JobFinder
-    disabled: false
-- rule_set:
-    name: BeautyCamera
-    match: BeautyCamera
-    policy: BeautyCamera
-    disabled: false
-- rule_set:
-    name: CGB
-    match: https://whatshub.top/rule/CGB.list
-    policy: CGB
-    disabled: false
-- rule_set:
-    name: BOCOM
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BOCOM/BOCOM.list
-    policy: BOCOM
-    disabled: false
-- rule_set:
-    name: CEB
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/CEB/CEB.list
-    policy: CEB
-    disabled: false
-- rule_set:
-    name: CCB
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/CCB/CCB.list
-    policy: CCB
-    disabled: false
-- rule_set:
-    name: PSBC
-    match: https://whatshub.top/rule/PSBC.list
-    policy: PSBC
-    disabled: false
-- rule_set:
-    name: CMB
-    match: https://whatshub.top/rule/CMB.list
-    policy: CMB
-    disabled: false
-- rule_set:
-    name: BOC
-    match: https://whatshub.top/rule/BOC.list
-    policy: BOC
-    disabled: false
-- rule_set:
-    name: ABC
-    match: https://whatshub.top/rule/ABC.list
-    policy: ABC
-    disabled: false
-- rule_set:
-    name: ChinaUnicom
-    match: https://whatshub.top/rule/ChinaUnicom.list
-    policy: ChinaUnicom
-    disabled: false
-- rule_set:
-    name: ChinaTelecom
-    match: https://whatshub.top/rule/ChinaTelecom.list
-    policy: ChinaTelecom
-    disabled: false
-- rule_set:
-    name: GaoDeMap
-    match: https://whatshub.top/rule/GaoDe.list
-    policy: GaoDeMap
-    disabled: false
-- rule_set:
-    name: YYeTs
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YYeTs/YYeTs.list
-    policy: YYeTs
-    disabled: false
-- rule_set:
-    name: Himalaya
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Himalaya/Himalaya.list
-    policy: Himalaya
-    disabled: false
-- rule_set:
-    name: TencentVideo
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TencentVideo/TencentVideo.list
-    policy: TencentVideo
-    disabled: false
-- rule_set:
-    name: Bilibili
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BiliBili/BiliBili.list
-    policy: Bilibili
-    disabled: false
-- rule_set:
-    name: Bilibili
-    match: https://whatshub.top/rule/BiliBili.list
-    policy: Bilibili
-    disabled: false
-- rule_set:
-    name: SMZDM
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/SMZDM/SMZDM.list
-    policy: SMZDM
-    disabled: false
-- rule_set:
-    name: NetEaseMusic
-    match: https://whatshub.top/rule/NetEaseMusic.list
-    policy: NetEaseMusic
-    disabled: false
-- rule_set:
-    name: NetEaseMusic
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/NetEaseMusic/NetEaseMusic.list
-    policy: NetEaseMusic
-    disabled: false
-- rule_set:
-    match: SougouInput
-    policy: SougouInput
-- rule_set:
-    match: https://whatshub.top/rule/QQ.list
-    policy: QQ
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/ASN-CN.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/ChinaASN/ChinaASN.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaIPs/ChinaIPs.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://github.com/Repcz/Tool/raw/X/Egern/Rules/APNs.yaml
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaDNS/ChinaDNS.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/China.list
-    policy: DIRECT
-    disabled: false
-- geoip:
-    match: CN
-    policy: DIRECT
-    no_resolve: false
-    disabled: false
-- rule_set:
-    name: LAN-Routing
-    match: https://raw.githubusercontent.com/IBL3ND/rule/refs/heads/main/LAN.list
-    policy: DIRECT
-    disabled: false
-- rule_set:
-    match: https://whatshub.top/rule/Proxy.list
-    policy: iBL3ND
-    disabled: false
-- default:
-    policy: iBL3ND
-url_rewrites:
-- match: ^https?://(.*?L[.])?(?:glgoogle).cn
-  location: https://$1google.com
-  status_code: 302
-header_rewrites:
-- delete:
-    match: ^https?:\/\/m\.360buyimg\.com\/mobilecms\/s1125x2436_jfs
-    name: ''
-    type: request
-body_rewrites:
-- response_jq:
-    match: '^https?://i\.instagram\.com/api/v1/feed/timeline/.* '
-    filter: 'del(.items[]? | select(.injected_story_type? != null)) '
-    disabled: false
-map_locals:
-- match: ^https?://.*instagram\.com/logging/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://analytics\.facebook\.com/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://.*\.facebook\.com/tr/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://graph\.facebook\.com/.*logging.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://.*\.doubleclick\.net/.*
-  to: emtpty.json
-  status_code: 200
-- match: ^https?://firebaselogging\.googleapis\.com/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://.*\.googlesyndication\.com/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://pagead2\.googlesyndication\.com/.*
-  to: empty.json
-  status_code: 200
-- match: ^https?://googleads\.g\.doubleclick\.net/.*
-  to: empty.json
-  status_code: 200
-scriptings:
-- http_response:
-    name: 'ig_no_ads '
-    match: '^https?://i\.instagram\.com/api/v1/feed/timeline/.* '
-    script_url: ig_no_ads.js
-    body_required: true
-    binary_body: false
-- schedule:
-    name: TestFlight-Monitor
-    cron: '* * * * * ?'
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/TestFlight.js
-    env:
-      TF: 2dxvn5Sv
-    disabled: true
-- generic:
-    name: HeWeather-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Weather_Widget.JS
-- generic:
-    name: Subscription-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Sub_Widget.JS
-- generic:
-    name: CSG-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CSG_Widget.JS
-- generic:
-    name: ChinaUnicom-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Unicom_Widget.JS
-- generic:
-    name: ChinaTelecom-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CT_Widget.JS
-- generic:
-    name: CBN-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CBN_Widget.JS
-- generic:
-    name: Crypto-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Crypto_Widget.JS
-- generic:
-    name: Lottery-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Lottery-Widget.JS
-- generic:
-    name: AppStore-FreeApps-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/App_Store_Widget.JS
-- generic:
-    name: Gold-Widget
-    script_url: https://raw.githubusercontent.com/Revicess/Egern/refs/heads/master/widget/Gold_XAU.js
-- generic:
-    name: NetworkInfo-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Net_Info.JS
-- generic:
-    name: NetworkSpeed-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/NetSpeed_Widget.JS
-- generic:
-    name: IP-Clean-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/IP_Clean.JS
-- generic:
-    name: NetworkDiag-Radar-Widget
-    script_url: https://raw.githubusercontent.com/xcgtb/Egern-Widgets/main/Network-Pro.js
-- generic:
-    name: IP-Streaming-Unlock-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/IP_STR_Widget.JS
-- generic:
-    name: Proxy-Check-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Proxy_Check.JS
-- generic:
-    name: GoldPrice-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Gold_Widgets.JS
-- generic:
-    name: OilPrice-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Oil_Widget.JS
-- generic:
-    name: Almanac-Widget
-    script_url: https://github.com/jnlaoshu/MySelf/blob/main/Egern/Widget/Almanac.js
-- generic:
-    name: Holiday-Countdown-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Holiday_Countdown.js
-- generic:
-    name: Perpetual-Calendar-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CN_Cal.JS
-- generic:
-    name: FX-Rate-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/FX_Rate.JS
-- generic:
-    name: CLS-News-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/CLS_Widget.JS
-- generic:
-    name: HotSearch-Widget
-    script_url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/HSW_Widget.JS
-mitm:
-  ca_p12: egern.p12
-  ca_passphrase: egern
-  hostnames:
-    includes:
-    - '*.instagram.com'
-    - '*.facebook.com'
-    - www.netflix.com
-    - www.netflix.com:443
-    - 149.154.167.92:443
-    - buy.itunes.apple.com
-widgets:
-- name: Lottery-Draw
-  script_name: Lottery-Widget
-  env:
-    LotteryType: Qixingcai
-- name: Crypto-Currency
-  script_name: Crypto-Widget
-  env:
-    btcType: BTC,ETH,BNB
-- name: SpeedTest-Widget
-  script_name: NetworkSpeed-Widget
-- name: OilPrice-Widget
-  script_name: OilPrice-Widget
-  env:
-    region: hainan/haikou
-- name: Holiday-Widget
-  script_name: Holiday-Countdown-Widget
-- name: FreeApps-Widget
-  script_name: AppStoreAppStore-FreeApps-Widget
-- name: HotSearch-Widget
-  script_name: HotSearch-Widget
-- name: Perpetual-Calendar
-  script_name: Perpetual-Calendar-Widget
-- name: Gold
-  script_name: Gold-Widget
-  env:
-    KLT: '60'
-- name: NetworkDiag-Radar
-  script_name: NetworkDiag-Radar-Widget
-- name: IP-StreamingUnlock
-  script_name: IP-Streaming-Unlock-Widget
-modules:
-- name: Nicegram NoAds & Privacy
-  url: ''
-  enabled: true
-- url: http://script.hub/file/_start_/https://ddgksf2013.top/scripts/appraven.vip.js/_end_/appraven.vip.sgmodule?type=qx-rewrite&n=Appraven%E4%BC%9A%E5%91%98%E8%A7%A3%E9%94%81%40ddgksf2013+%E4%BC%AA%E8%A3%85%E4%BC%9A%E5%91%98%EF%BC%8C%E4%B8%BB%E9%A1%B5%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=ddgksf2013
-  enabled: true
-- url: http://script.hub/file/_start_/https://ddgksf2013.top/scripts/nicegram.vip.js/_end_/nicegram.vip.sgmodule?type=qx-rewrite&n=Nicegram%E4%BC%9A%E5%91%98%E8%A7%A3%E9%94%81%40ddgksf2013+%E8%A7%A3%E9%94%81Nicegram%E4%BC%9A%E5%91%98&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=ddgksf2013
-  enabled: true
-- url: http://script.hub/file/_start_/https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.quanx.conf/_end_/boxjs.rewrite.quanx.sgmodule?type=qx-rewrite&n=boxjs%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40chavyleung+%E8%84%9A%E6%9C%AC%E7%AE%A1%E7%90%86%E5%92%8C%E6%95%B0%E6%8D%AE%E6%8C%81%E4%B9%85%E5%8C%96%E5%B7%A5%E5%85%B7&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=chavyleung
-  enabled: true
-- name: Spotify Premium
-  url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/Official/Spotify%20Plus.official.sgmodule
-  enabled: true
-- name: Iringo Location
-  url: https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Telegram.yaml
-  env:
-    CLIENT: Telegram
-  enabled: true
-- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/User-Agent.yaml
-  enabled: false
-- url: https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx
-  enabled: true
-- url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
-  enabled: true
-- url: https://yfamilys.com/module/adultraplus.sgmodule
-  enabled: true
-- url: http://script.hub/file/_start_/https://ddgksf2013.top/rewrite/StartUpAds.conf/_end_/StartUpAds.sgmodule?type=qx-rewrite&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module
-  enabled: true
-- url: http://script.hub/file/_start_/https://ddgksf2013.top/rewrite/StartUpAds.conf/_end_/StartUpAds.sgmodule?type=qx-rewrite&n=%E5%A2%A8%E9%B1%BC%E5%8E%BB%E5%BC%80%E5%B1%8F2.0%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%B7%B2%E6%8A%93%E5%8C%85400%E4%BD%99%E5%BA%94%E7%94%A8%E5%8E%BB%E5%BC%80%E5%B1%8F&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=ddgksf2013
-  enabled: true
-- name: App-Unlock-Collection
-  url: https://raw.githubusercontent.com/chxm1023/Script_X/main/Collections.sgmodule
-  enabled: true
-- name: Revenuecat-Unlock-Collection
-  url: http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/Reheji.js/_end_/Reheji.sgmodule?type=qx-rewrite&target=surge-module&del=true&jqEnabled=true
-  enabled: true
-- name: iTunes-Unlock-Collection
-  url: http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/iTunes.js/_end_/iTunes.sgmodule?type=qx-rewrite&target=surge-module&del=true&jqEnabled=true
-  enabled: true
-- url: https://loon.103516.xyz/Plugin/Goofish.lpx
-  enabled: true
-- name: YouTube-AdBlock
-  url: https://raw.githubusercontent.com/Maasea/sgmodule/master/YouTube.Enhance.sgmodule
-  enabled: true
-- url: https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.yaml
-  compat_arguments:
-    Type: Translate
-    ShowOnly: 'true'
-  enabled: true
-- url: https://raw.githubusercontent.com/jadkg/egern/refs/heads/main/missav.module
-  enabled: true
-- url: https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Module/Function/FKTG.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/%E5%BE%AE%E5%8D%9A%E8%BD%BB%E4%BA%AB%E7%89%88%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/%E7%BD%91%E6%98%93%E6%96%B0%E9%97%BB%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/%E5%A8%81%E9%94%8B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule
-  enabled: true
-- name: Proxy-SpeedTest
-  url: https://raw.githubusercontent.com/Keywos/rule/refs/heads/main/script/linkey/linkey.egern
-  enabled: true
-- name: Google-Redirect
-  url: https://raw.githubusercontent.com/cc63/Surge/main/Module/Spec/Google_Rewrite.sgmodule
-  enabled: true
-- url: https://ddgksf2013.top/module/ScriptHub.Egern.sgmodule
-  enabled: true
-- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/surge-loon-to-egern.yaml
-  enabled: true
-- name: Boxjs
-  url: https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.sgmodule
-  enabled: true
-- name: Sub-Store
-  url: https://raw.githubusercontent.com/egerndaddy/Sub-Store/refs/heads/patch-2/config/Egern.yaml
-  enabled: true
-- name: 'Script Hub(β): Rewrite & Ruleset-Conversion'
-  url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.beta.surge.sgmodule
-  enabled: true
+  - select:
+      name: iBL3ND
+      policies:
+        - Manual-Select
+        - DIRECT
+        - Singapore-Node
+        - Hong-Kong-Node
+        - Japan-Node
+        - Korea-Node
+        - Taiwan-Node
+        - USA-Node
+        - Malaysia-Node
+        - Thailand-Node
+        - India-Node
+        - Vietnam-Node
+        - Dedicated-Line-Node
+        - AiTk-Node
+        - Macau-Node
+        - Philippines-Node
+        - Indonesia-Node
+        - Cambodia-Node
+        - Bhutan-Node
+        - Myanmar-Node
+        - Laos-Node
+        - Australia
+        - Nepal-Node
+        - Pakistan-Node
+        - Bangladesh-Node
+        - SriLanka-Node
+        - Mongolia-Node
+        - Turkmenistan-Node
+        - Kazakhstan-Node
+        - Uzbekistan-Node
+        - Turkey-Node
+        - Tajikistan-Node
+        - Maldives-Node
+        - Iran-Node
+        - Kyrgyzstan-Node
+        - Israel-Node
+        - UAE-Node
+        - SaudiArabia-Node
+        - Qatar-Node
+        - Kuwait-Node
+        - Oman-Node
+        - Bahrain-Node
+        - Jordan-Node
+        - Lebanon-Node
+        - Syria-Node
+        - Iraq-Node
+        - Afghanistan-Node
+        - Yemen-Node
+        - Maldives-Node
+        - Bhutan-Node
+        - Tajikistan-Node
+        - Turkmenistan-Node
+        - Kyrgyzstan-Node
+        - EastTimor-Node
+        - Armenia-Node
+        - Azerbaijan-Node
+        - Georgia-Node
+        - Albania-Node
+        - Andorra-Node
+        - Austria-Node
+        - Belarus-Node
+        - Belgium-Node
+        - BosniaHerzegovina-Node
+        - Bulgaria-Node
+        - Croatia-Node
+        - Cyprus-Node
+        - Czech-Node
+        - Denmark-Node
+        - Estonia-Node
+        - Finland-Node
+        - France-Node
+        - Germany-Node
+        - Greece-Node
+        - Hungary-Node
+        - Iceland-Node
+        - Ireland-Node
+        - Italy-Node
+        - Latvia-Node
+        - Liechtenstein-Node
+        - Lithuania-Node
+        - Luxembourg-Node
+        - Malta-Node
+        - Moldova-Node
+        - Monaco-Node
+        - Montenegro-Node
+        - Netherlands-Node
+        - NorthMacedonia-Node
+        - Norway-Node
+        - Poland-Node
+        - Portugal-Node
+        - Romania-Node
+        - Russia-Node
+        - SanMarino-Node
+        - Serbia-Node
+        - Slovakia-Node
+        - Slovenia-Node
+        - Spain-Node
+        - Sweden-Node
+        - Switzerland-Node
+        - Ukraine-Node
+        - UK-Node
+        - Argentina-Node
+        - Algeria-Node
+        - Angola-Node
+        - AntiguaBarbuda-Node
+        - Barbados-Node
+        - PapuaNewGuinea-Node
+        - Bahamas-Node
+        - Paraguay-Node
+        - Benin-Node
+        - Botswana-Node
+        - Brazil-Node
+        - BurkinaFaso-Node
+        - Burundi-Node
+        - CapeVerde-Node
+        - Cameroon-Node
+        - Canada-Node
+        - CentralAfricanRepublic-Node
+        - Chad-Node
+        - Chile-Node
+        - Comoros-Node
+        - RepublicCongo-Node
+        - DRCongo-Node
+        - CostaRica-Node
+        - IvoryCoast-Node
+        - Cuba-Node
+        - Djibouti-Node
+        - Dominica-Node
+        - DominicanRepublic-Node
+        - Ecuador-Node
+        - Egypt-Node
+        - ElSalvador-Node
+        - EquatorialGuinea-Node
+        - Eritrea-Node
+        - Ethiopia-Node
+        - Fiji-Node
+        - Gabon-Node
+        - Gambia-Node
+        - Ghana-Node
+        - Grenada-Node
+        - Guatemala-Node
+        - Guinea-Node
+        - GuineaBissau-Node
+        - Guyana-Node
+        - Haiti-Node
+        - Honduras-Node
+        - Jamaica-Node
+        - Kenya-Node
+        - Kiribati-Node
+        - Kosovo-Node
+        - Lesotho-Node
+        - Liberia-Node
+        - Libya-Node
+        - Madagascar-Node
+        - Malawi-Node
+        - Mali-Node
+        - Mauritania-Node
+        - Mauritius-Node
+        - Mexico-Node
+        - Micronesia-Node
+        - Mozambique-Node
+        - Namibia-Node
+        - Nauru-Node
+        - NewZealand-Node
+        - Nicaragua-Node
+        - Niger-Node
+        - Nigeria-Node
+        - NorthKorea-Node
+        - Palau-Node
+        - Panama-Node
+        - Peru-Node
+        - Rwanda-Node
+        - SaintKittsNevis-Node
+        - SaintLucia-Node
+        - SaintVincentGrenadines-Node
+        - Samoa-Node
+        - SaoTomePrincipe-Node
+        - Senegal-Node
+        - Seychelles-Node
+        - SierraLeone-Node
+        - Singapore-Node
+        - SolomonIslands-Node
+        - Somalia-Node
+        - SouthAfrica-Node
+        - SouthSudan-Node
+        - Sudan-Node
+        - Suriname-Node
+        - Eswatini-Node
+        - Tanzania-Node
+        - Togo-Node
+        - Tonga-Node
+        - TrinidadTobago-Node
+        - Tunisia-Node
+        - Tuvalu-Node
+        - Uganda-Node
+        - Uruguay-Node
+        - Vanuatu-Node
+        - VaticanCity-Node
+        - Venezuela-Node
+        - Zambia-Node
+        - Zimbabwe-Node
+      flatten: false
+      icon: https://iili.io/K0KrBdQ.png
+      hidden: false
+  - select:
+      name: AiTk-Node
+      policies:
+        - India-Node
+        - USA-Node
+        - Korea-Node
+        - Japan-Node
+        - Taiwan-Node
+        - Singapore-Node
+      flatten: true
+      icon: https://iili.io/KSBUGgn.png
+      hidden: false
+  - select:
+      name: Manual-Select
+      policies: []
+      flatten: true
+      block_quic: true
+      icon: https://iili.io/K0KvJv1.png
+      hidden: false
+  - auto_test:
+      name: Hong-Kong-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: ^(?!.*×).*(?:🇭🇰|Hong Kong|Hong|HK|HKG|HongKong).*$
+      icon: https://iili.io/FaAI3Bt.png
+      hidden: false
+  - auto_test:
+      name: Singapore-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇬|Singapore|Singapore|SG
+      icon: https://iili.io/FaRfFXn.png
+      hidden: false
+  - auto_test:
+      name: Taiwan-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇹🇼|Taiwan|Taiwan|TW|Tai
+      icon: https://iili.io/Kb9Iauj.png
+      hidden: false
+  - auto_test:
+      name: Japan-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: \b(?!.*×)\b(🇯🇵|Japan|Japan|JP)\b
+      icon: https://iili.io/Fa5AnTb.png
+      hidden: false
+  - auto_test:
+      name: Korea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇰🇷|Korea|Korea|KR
+      icon: https://iili.io/Fa5Mdn1.png
+      hidden: false
+  - auto_test:
+      name: USA-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇺🇸|USA|United States|USA|US|States
+      icon: https://iili.io/FaAug7s.png
+      hidden: false
+  - auto_test:
+      name: Malaysia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇾|Malaysia|Malaysia|Malaysia|MY|Malay
+      icon: https://iili.io/FaA7mPV.png
+      hidden: true
+  - auto_test:
+      name: Thailand-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇹🇭|Thailand|THA|TH
+      icon: https://iili.io/FaA5hmb.png
+      hidden: true
+  - auto_test:
+      name: India-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇮🇳|India|India|IND|IN
+      icon: https://iili.io/FaARol9.png
+      hidden: true
+  - auto_test:
+      name: Vietnam-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇻🇳|Vietnam|VNM|VN
+      icon: https://iili.io/FaTC2yP.png
+      hidden: true
+  - auto_test:
+      name: Dedicated-Line-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: IEPL|IPLC|BGP
+      icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/Fast.png
+      hidden: true
+  - auto_test:
+      name: Macau-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇴|Macau|MAC|MO
+      hidden: true
+  - auto_test:
+      name: Netherlands-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇱|Netherlands|NLD|NL
+      hidden: true
+  - auto_test:
+      name: Argentina-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇦🇷|Argentina|ARG|AR
+      hidden: true
+  - auto_test:
+      name: Algeria-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇩🇿|Algeria|DZA|DZ
+      hidden: true
+  - auto_test:
+      name: Angola-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇦🇴|Angola|AGO|AO
+      hidden: true
+  - auto_test:
+      name: AntiguaBarbuda-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇦🇬|AntiguaBarbuda|ATG|AG
+      hidden: true
+  - auto_test:
+      name: Barbados-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇧|Barbados|BRB|BB
+      hidden: true
+  - auto_test:
+      name: Namibia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇦|Namibia|NAM|NA
+      hidden: true
+  - auto_test:
+      name: Nauru-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇷|Nauru|NRU|NR
+      hidden: true
+  - auto_test:
+      name: NewZealand-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇿|NewZealand|NZL|NZ
+      hidden: true
+  - auto_test:
+      name: Nicaragua-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇮|Nicaragua|NIC|NI
+      hidden: true
+  - auto_test:
+      name: Niger-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇪|Niger|NER|NE
+      hidden: true
+  - auto_test:
+      name: Palestine-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇸|Palestine|Palestine|PSE|PS
+      hidden: true
+  - auto_test:
+      name: Nigeria-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇳🇬|Nigeria|NGA|NG
+      hidden: true
+  - auto_test:
+      name: NorthKorea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇰🇵|NorthKorea|PRK|KP
+      hidden: true
+  - auto_test:
+      name: Australia
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇦🇺|Australia|Australia|AUS|AU
+      hidden: true
+  - auto_test:
+      name: Belize-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇿|Belize|Belize|BZ
+      hidden: true
+  - auto_test:
+      name: Palau-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇼|Palau|PLW|PW
+      hidden: true
+  - auto_test:
+      name: Panama-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇦|Panama|PAN|PA
+      hidden: true
+  - auto_test:
+      name: Peru-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇪|Peru|PER|PE
+      hidden: true
+  - auto_test:
+      name: Morocco
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇦|Morocco|MAR|MA
+      hidden: true
+  - auto_test:
+      name: Rwanda-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇷🇼|Rwanda|RWA|RW
+      hidden: true
+  - auto_test:
+      name: SaintKittsNevis-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇰🇳|SaintKittsNevis|KNA|KN
+      hidden: true
+  - auto_test:
+      name: SaintLucia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇱🇨|SaintLucia|LCA|LC
+      hidden: true
+  - auto_test:
+      name: SaintVincentGrenadines-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇻🇨|SaintVincentGrenadines|VCT|VC
+      hidden: true
+  - auto_test:
+      name: Samoa-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇼🇸|Samoa|WSM|WS
+      hidden: true
+  - auto_test:
+      name: SaoTomePrincipe-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇹|SaoTomePrincipe|STP|ST
+      hidden: true
+  - auto_test:
+      name: Senegal-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇳|Senegal|SEN|SN
+      hidden: true
+  - auto_test:
+      name: Seychelles-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇨|Seychelles|SYC|SC
+      hidden: true
+  - auto_test:
+      name: SierraLeone-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇱|SierraLeone|SLE|SL
+      hidden: true
+  - auto_test:
+      name: PapuaNewGuinea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇬|PapuaNewGuinea|PNG|PG
+      hidden: true
+  - auto_test:
+      name: Bahamas-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇸|Bahamas|BHS|BS
+      hidden: true
+  - auto_test:
+      name: Paraguay-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇵🇾|Paraguay|PRY|PY
+      hidden: true
+  - auto_test:
+      name: Benin-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇯|Benin|BEN|BJ
+      hidden: true
+  - auto_test:
+      name: Botswana-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇼|Botswana|BWA|BW
+      hidden: true
+  - auto_test:
+      name: Brazil-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇷|Brazil|BRA|BR
+      hidden: true
+  - auto_test:
+      name: Lesotho-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇱🇸|Lesotho|LSO|LS
+      hidden: true
+  - auto_test:
+      name: Liberia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇱🇷|Liberia|LBR|LR
+      hidden: true
+  - auto_test:
+      name: Libya-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇱🇾|Libya|LBY|LY
+      hidden: true
+  - auto_test:
+      name: Madagascar-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇬|Madagascar|MDG|MG
+      hidden: true
+  - auto_test:
+      name: Malawi-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇼|Malawi|MWI|MW
+      hidden: true
+  - auto_test:
+      name: Mali-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇱|Mali|MLI|ML
+      hidden: true
+  - auto_test:
+      name: Mauritania-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇷|Mauritania|MRT|MR
+      hidden: true
+  - auto_test:
+      name: Mauritius-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇺|Mauritius|MUS|MU
+      hidden: true
+  - auto_test:
+      name: Mexico-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇽|Mexico|MEX|MX
+      hidden: true
+  - auto_test:
+      name: Micronesia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇫🇲|Micronesia|FSM|FM
+      hidden: true
+  - auto_test:
+      name: Mozambique-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇿|Mozambique|MOZ|MZ
+      hidden: true
+  - auto_test:
+      name: BurkinaFaso-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇫|BurkinaFaso|BFA|BF
+      hidden: true
+  - auto_test:
+      name: Burundi-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇧🇮|Burundi|BDI|BI
+      hidden: true
+  - auto_test:
+      name: CapeVerde-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇻|CapeVerde|CPV|CV
+      hidden: true
+  - auto_test:
+      name: Cameroon-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇲|Cameroon|CMR|CM
+      hidden: true
+  - auto_test:
+      name: Canada-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇦|Canada|CAN|CA
+      hidden: true
+  - auto_test:
+      name: CentralAfricanRepublic-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇫|CentralAfricanRepublic|CAF|CF
+      hidden: true
+  - auto_test:
+      name: Chad-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇹🇩|Chad|TCD|TD
+      hidden: true
+  - auto_test:
+      name: Chile-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇱|Chile|CHL|CL
+      hidden: true
+  - auto_test:
+      name: Comoros-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇰🇲|Comoros|COM|KM
+      hidden: true
+  - auto_test:
+      name: RepublicCongo-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇬|RepublicCongo|COG|CG
+      hidden: true
+  - auto_test:
+      name: DRCongo-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇩|DRCongo|COD|CD
+      hidden: true
+  - auto_test:
+      name: NorthMacedonia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇲🇰|NorthMacedonia|MKD|MK
+      hidden: true
+  - auto_test:
+      name: CostaRica-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇷|CostaRica|CRI|CR
+      hidden: true
+  - auto_test:
+      name: IvoryCoast-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇮|IvoryCoast|CIV|CI
+      hidden: true
+  - auto_test:
+      name: Cuba-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇨🇺|Cuba|CUB|CU
+      hidden: true
+  - auto_test:
+      name: Djibouti-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇩🇯|Djibouti|DJI|DJ
+      hidden: true
+  - auto_test:
+      name: Dominica-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇩🇲|Dominica|DMA|DM
+      hidden: true
+  - auto_test:
+      name: DominicanRepublic-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇩🇴|DominicanRepublic|DOM|DO
+      hidden: true
+  - auto_test:
+      name: Ecuador-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇪🇨|Ecuador|ECU|EC
+      hidden: true
+  - auto_test:
+      name: Egypt-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇪🇬|Egypt|EGY|EG
+      hidden: true
+  - auto_test:
+      name: ElSalvador-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇸🇻|ElSalvador|SLV|SV
+      hidden: true
+  - auto_test:
+      name: EquatorialGuinea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇶|EquatorialGuinea|GNQ|GQ
+      hidden: true
+  - auto_test:
+      name: Eritrea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇪🇷|Eritrea|ERI|ER
+      hidden: true
+  - auto_test:
+      name: Ethiopia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇪🇹|Ethiopia|ETH|ET
+      hidden: true
+  - auto_test:
+      name: Fiji-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇫🇯|Fiji|FJI|FJ
+      hidden: true
+  - auto_test:
+      name: Gabon-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇦|Gabon|GAB|GA
+      hidden: true
+  - auto_test:
+      name: Gambia-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇲|Gambia|GMB|GM
+      hidden: true
+  - auto_test:
+      name: Ghana-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇭|Ghana|GHA|GH
+      hidden: true
+  - auto_test:
+      name: Grenada-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇩|Grenada|GRD|GD
+      hidden: true
+  - auto_test:
+      name: Guatemala-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇹|Guatemala|GTM|GT
+      hidden: true
+  - auto_test:
+      name: Guinea-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇳|Guinea|GIN|GN
+      hidden: true
+  - auto_test:
+      name: GuineaBissau-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇼|GuineaBissau|GNB|GW
+      hidden: true
+  - auto_test:
+      name: Guyana-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇬🇾|Guyana|GUY|GY
+      hidden: true
+  - auto_test:
+      name: Haiti-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇭🇹|Haiti|HTI|HT
+      hidden: true
+  - auto_test:
+      name: Honduras-Node
+      policies:
+        - Manual-Select
+      flatten: true
+      filter: 🇭🇳|Honduras|HND|HN
+      hidden: true
